@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGame - Конвертер Minecraft</title>
+    <link rel="stylesheet" href="../mane.css">
+    <link rel="stylesheet" href="../css/converter.css">
+</head>
+<body>
+    <header>
+        <div id="title">
+            <a href="../index.html">
+                <h1><b id="w_web">Web</b>Game</h1>
+            </a>
+        </div>
+        <div id="sign">
+            <a href="../index.html" class="about">Главная</a>
+            <a href="converter.html" class="about">Конвертер Minecraft</a>
+            <a href="admin.html" class="about">Управление играми</a>
+        </div>
+    </header>
+
+    <main class="converter-page">
+        <section class="converter-card">
+            <p class="converter-label">MINECRAFT ECONOMY</p>
+            <h1>Конвертер ресурсов</h1>
+            <p class="converter-description">Переводи игровые ресурсы друг в друга по условному курсу.</p>
+
+            <div class="converter-field">
+                <label for="amount">Количество</label>
+                <input id="amount" type="number" min="0" step="any" value="1" placeholder="Введите количество">
+            </div>
+
+            <div class="converter-selects">
+                <div class="converter-field">
+                    <label for="from-currency">Из валюты</label>
+                    <select id="from-currency"></select>
+                </div>
+                <button id="swap-button" class="swap-button" type="button" aria-label="Поменять валюты местами">⇅</button>
+                <div class="converter-field">
+                    <label for="to-currency">В валюту</label>
+                    <select id="to-currency"></select>
+                </div>
+            </div>
+
+            <button id="convert-button" class="convert-button" type="button">Конвертировать</button>
+            <p id="result" class="converter-result" aria-live="polite">Загрузка валют...</p>
+            <p id="converter-error" class="converter-error" role="alert"></p>
+            <p class="converter-note">Курсы придуманы для задания и не являются официальной экономикой Minecraft.</p>
+        </section>
+    </main>
+
+    <script src="../js/converter.js"></script>
+</body>
+</html>
