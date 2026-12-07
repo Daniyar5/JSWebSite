@@ -1,0 +1,27 @@
+[
+    {
+        "id": "diamond",
+        "name": "Алмаз",
+        "value": 1000
+    },
+    {
+        "id": "emerald",
+        "name": "Изумруд",
+        "value": 100
+    },
+    {
+        "id": "gold",
+        "name": "Золото",
+        "value": 20
+    },
+    {
+        "id": "iron",
+        "name": "Железо",
+        "value": 5
+    },
+    {
+        "id": "copper",
+        "name": "Медь",
+        "value": 1
+    }
+]
